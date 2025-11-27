@@ -217,3 +217,85 @@ section {
     opacity: 1;
     transform: scale(1);
 }
+
+/* -----------------------------------------
+   MOBILE IMPROVEMENTS
+-------------------------------------------*/
+@media (max-width: 768px) {
+
+    /* NAVBAR FIX */
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+        padding: 16px;
+        text-align: center;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    /* HERO FIX */
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+        line-height: 38px;
+    }
+
+    .hero-content h2 {
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    .profile-img {
+        width: 180px;
+        margin-top: 20px;
+    }
+
+    /* ABOUT SECTION */
+    .about {
+        padding: 40px 20px;
+        font-size: 15px;
+        line-height: 24px;
+    }
+
+    /* SKILLS GRID */
+    .skill-cards {
+        grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+        gap: 12px;
+        padding: 0 10px;
+    }
+
+    .skill-card {
+        padding: 14px;
+        font-size: 14px;
+    }
+
+    /* PROJECTS GRID */
+    .project-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 0 10px;
+    }
+
+    .project-card {
+        padding: 16px;
+    }
+
+    .project-card img {
+        height: 150px;
+    }
+
+    /* CONTACT SECTION */
+    .contact {
+        padding: 40px 20px;
+        font-size: 15px;
+    }
+}
